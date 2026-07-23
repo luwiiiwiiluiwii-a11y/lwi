@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Teman-Teman Tersayang 🐾💗</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 20px;
+    font-family: "Arial", sans-serif;
+    background: linear-gradient(#ffd6e8, #fff0f7);
+    text-align: center;
+    min-height: 100vh;
+    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  /* --- Halaman Amplop --- */
+  #envelope-screen {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+  }
+
+  #envelope-screen:hover {
+    transform: scale(1.05);
+  }
+
+  .envelope {
+    font-size: 100px;
+    animation: bounce 1.5s infinite ease-in-out;
+  }
+
+  .click-hint {
+    color: #ff4f91;
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+  }
+
+  /* --- Konten Utama --- */
+  #main-content {
+    display: none;
+    width: 100%;
+    animation: fadeIn 1s ease-in-out forwards;
+  }
+
+  h1 {
+    color: #ff4f91;
+    animation: pop 1.5s infinite alternate ease-in-out;
+  }
+
+  .subtitle {
+    color: #ff7bad;
+    font-size: 18px;
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+    max-width: 1000px;
+  }
+
+  .card {
+    background: white;
+    width: 250px;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 4px 15px rgba(255, 79, 145, 0.2);
+    transition: transform 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+  }
+
+  .card h3 {
+    color: #ff4f91;
+    margin-bottom: 10px;
+  }
+
+  .card p {
+    color: #555;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  /* --- Animasi --- */
+  @keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+
+  @keyframes pop {
+    0% { transform: scale(1); }
+    100% { transform: scale(1.05); }
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+</style>
+</head>
+<body>
+
+  <div id="envelope-screen" onclick="openEnvelope()">
+    <div class="envelope">✉️</div>
+    <div class="click-hint">Klik Amplop untuk Membuka! 🐾💗</div>
+  </div>
+
+  <div id="main-content">
+    <h1>Halo Sahabat-Sahabat Cantikku! 🐾💗</h1>
+    <p class="subtitle">Ada pesan manis spesial buat kalian hari ini ✨</p>
+    
+    <div class="container">
+      <div class="card">
+        <h3>Piyaa ✨</h3>
+        <p>Bestie tercantik dan paling pengertian! Makasih ya selalu ada di setiap momen suka dan duka. Dunia berasa lebih berwarna kalau ada kamu! 💖</p>
+      </div>
+
+      <div class="card">
+        <h3>Kaka Saarah 🌸</h3>
+        <p>Sosok kakak impian yang selalu bikin nyaman dan adem. Udah paling cantik, hangat, dan selalu bisa diandalkan. Sayang Kaka banyak-banyak! 🥰</p>
+      </div>
+
+      <div class="card">
+        <h3>Novita 📚✨</h3>
+        <p>Si ambis, pinter, dan super cantik! Selalu kagum sama semangat kamu. Makasih ya udah sering jadi inspirasi dan penyemangat buat kita semua! 💫</p>
+      </div>
+
+      <div class="card">
+        <h3>Calista 🎀</h3>
+        <p>Paket lengkap banget: imut, cantik, plus rajin dan ambis! Kehadiran kamu selalu bikin suasana jadi tambah gemes dan ceria. Stay cute ya! 🧸</p>
+      </div>
+
+      <div class="card">
+        <h3>Nana 🍓</h3>
+        <p>Paling tua tapi mukanya paling mungil dan imut-imut! Kakak yang satu ini gemesin banget dan selalu berhasil bikin suasana jadi hangat. Love you! 💗</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function openEnvelope() {
+      document.getElementById("envelope-screen").style.display = "none";
+      document.getElementById("main-content").style.display = "block";
+    }
+  </script>
+</body>
+</html>
